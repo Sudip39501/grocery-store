@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+/* :root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+@theme {
+  --color-primary: #02b290;
+  --color-secondary: #082830;
+}
+
+::-webkit-scrollbar{
+  width: 8px !important;
+  height: 8px  !important;
+}
+
+::-webkit-scrollbar-thumb{
+  background-color: var(--color-primary) !important;
+  
+}
+
+::-webkit-scrollbar-track{
+  background-color: #fff !important;
+} 
+
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.swiper-button-prev svg,
+.swiper-button-next svg {
+  width: 25px !important;
+  height: 25px !important;
+  color: black;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover{
+  background-color: var(--color-primary);
+  
+}
+
+
+.swiper-button-prev:hover svg,
+.swiper-button-next:hover svg{
+  color: white;
+}
+
+.swiper-pagination-bullet{
+  background-color: var(--color-primary) !important;
+}
+
+
+.MuiTabs-list button {
+  font-weight: 600 !important;
+}
+
+.MuiTabs-list .Mui-selected {
+  /* color: var(--color-primary) !important; */
+  @apply text-primary! ;
+}
+
+.MuiTabs-indicator {
+  /* color: var(--color-primary) !important; */
+  @apply bg-primary! ;
+}
+
+.btn-border-g{
+  border: 1px solid var(--color-primary) !important;
+  font-weight: 600 !important ;
+  color: var(--color-primary) !important;
+
+}
+
+.btn-border-g:hover{
+  background-color: var(--color-primary) !important;
+  color: white !important;
+} 
+
+.scroll::-webkit-scrollbar-thumb{
+  background-color: #ccc !important;
+}
+
+ .MuiTypography-root{
+  font-size: 16px !important;
+}
+
+.Mui-checked {
+  color: var(--color-primary) !important;
+}
+
+.ReactCollapse--collapse {
+  transition: height 500ms;
+}
+
+
+
+/* .MuiFormControlLabel-root {
+  padding:2px 3px !important;
+} */
+
+.range-slider__thumb{
+  height: 18px !important;
+  width: 18px !important;
+  background-color: var(--color-primary) !important;
+}
+.range-slider{
+ height:  5px !important;
+}
+.range-slider__range{
+  height: 5px !important;
+  background-color: var(--color-primary) !important;
+}
+
+.MuiRating-iconEmpty{
+  display: none !important;
+}
+
+.MuiPagination-ul li .Mui-selected {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+}
